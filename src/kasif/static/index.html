@@ -1824,7 +1824,7 @@ function renderPrefs() {
     safety: `<div class="form"><label>${t("p.rows")}</label><code>${num(lim.max_rows)}</code><label>${t("p.timeout")}</label><code>${lim.timeout_s} s</code><label>${t("p.allowed")}</label><code>SELECT · WITH · UNION</code></div>
       <div class="how" style="margin-top:20px">${[["h1", "search", "#007aff"], ["h2", "code", "#5856d6"], ["h3", "shield", "#34c759"], ["h4", "bars", "#ff9500"]].map(([k, icn, col]) => `<div><i style="--k:${col}">${ic(icn)}</i><div><b>${t(k)}</b><p>${t(k + "d")}</p></div></div>`).join("")}</div>`,
     about: `<div class="about"><svg viewBox="0 0 128 128" style="width:80px;height:80px"><use href="#appicon"/></svg><h2>Kâşif</h2><p>${lang === "tr" ? "Sürüm" : "Version"} ${status?.version || ""}</p>
-      <p style="max-width:440px;margin:12px auto">${t("p.eval")}</p><p><a href="/docs" target="_blank">API</a> · <a href="https://github.com/numanak-b221210105/kasif" target="_blank" rel="noopener">GitHub</a> · MIT · © Numan AK</p></div>`,
+      <p style="max-width:440px;margin:12px auto">${t("p.eval")}</p><p><a href="/docs" target="_blank">API</a> · <a href="https://github.com/numan-ak/kasif" target="_blank" rel="noopener">GitHub</a> · MIT · © Numan AK</p></div>`,
   }[ptab];
   $("#pwB").innerHTML = body;
   $$("#pwB .seg").forEach((sg) => { segThumb(sg); $$("button", sg).forEach((b) => (b.onclick = () => {
