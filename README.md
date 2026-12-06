@@ -1,6 +1,6 @@
 # Kâşif
 
-![CI](https://github.com/numanak-b221210105/kasif/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/numan-ak/kasif/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -12,7 +12,7 @@ It works **without an LLM**. A rule engine built on a *semantic layer* handles e
 
 > *Kâşif* is Turkish for "explorer".
 
-**▶ Try it: https://numanak-b221210105.github.io/kasif/** (phone and desktop, installable, your data stays on your device)
+**▶ Try it: https://numan-ak.github.io/kasif/** (phone and desktop, installable, your data stays on your device)
 
 ![Kâşif web UI](docs/screenshot.jpg)
 
@@ -251,6 +251,6 @@ evals/          gold-SQL question sets and the evaluation script
 ## Author
 
 **Numan AK**, Computer Engineering, Sakarya University
-[GitHub](https://github.com/numanak-b221210105) · [LinkedIn](https://www.linkedin.com/in/numan-ak-b93555210)
+[GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak-b93555210)
 
 Licensed under the [MIT License](LICENSE).
