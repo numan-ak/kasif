@@ -2,6 +2,8 @@
   "name": "Kâşif — Ask your database in Turkish",
   "short_name": "Kâşif",
   "description": "Turkish questions to validated, read-only SQL, running fully in your browser.",
+  "meta_description": "Kâşif: Veritabanına Türkçe soru sor; soru doğrulanmış, salt okunur SQL sorgusuna çevrilir, sonuç grafik ve tabloyla gelir. Verin cihazında kalır. Ask your database in Turkish.",
+  "site_url": "https://numan-ak.github.io/kasif/",
   "package": "kasif",
   "module": "kasif.api:app",
   "index": "src/kasif/static/index.html",
