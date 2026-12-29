@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Kâşif</title>
+<title>Kâşif · veritabanına Türkçe soru sor | Numan AK</title>
+<meta name="author" content="Numan AK">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="numanak.com">
 <meta property="og:title" content="Kâşif: veritabanına Türkçe soru sor">
 <meta property="og:description" content="Türkçe soruyu doğrulanmış, salt okunur SQL sorgusuna çevirir; sonucu grafik ve tabloyla gösterir. Tarayıcıda çalışır.">
 <meta property="og:url" content="https://numanak.com/kasif/">
-<meta property="og:image" content="https://numanak.com/kasif/icons/og.jpg?v=2">
+<meta property="og:image" content="https://numanak.com/kasif/icons/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://numanak.com/kasif/icons/og.jpg?v=2">
+<meta name="twitter:image" content="https://numanak.com/kasif/icons/og.jpg?v=3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M95.1 32.9 L68.9 68.9 L64 64Z' fill='%238fc9d2'/%3E%3Cpath d='M95.1 32.9 L59.1 59.1 L64 64Z' fill='%234f93a3'/%3E%3Cpath d='M32.9 32.9 L68.9 59.1 L64 64Z' fill='%238fc9d2'/%3E%3Cpath d='M32.9 32.9 L59.1 68.9 L64 64Z' fill='%234f93a3'/%3E%3Cpath d='M32.9 95.1 L59.1 59.1 L64 64Z' fill='%238fc9d2'/%3E%3Cpath d='M32.9 95.1 L68.9 68.9 L64 64Z' fill='%234f93a3'/%3E%3Cpath d='M95.1 95.1 L59.1 68.9 L64 64Z' fill='%238fc9d2'/%3E%3Cpath d='M95.1 95.1 L68.9 59.1 L64 64Z' fill='%234f93a3'/%3E%3Cpath d='M64.0 4.0 L52.0 52.0 L64 64Z' fill='%23ffd88a'/%3E%3Cpath d='M64.0 4.0 L76.0 52.0 L64 64Z' fill='%23e08a1e'/%3E%3Cpath d='M124.0 64.0 L76.0 52.0 L64 64Z' fill='%232fa6b6'/%3E%3Cpath d='M124.0 64.0 L76.0 76.0 L64 64Z' fill='%230b3554'/%3E%3Cpath d='M64.0 124.0 L76.0 76.0 L64 64Z' fill='%232fa6b6'/%3E%3Cpath d='M64.0 124.0 L52.0 76.0 L64 64Z' fill='%230b3554'/%3E%3Cpath d='M4.0 64.0 L52.0 76.0 L64 64Z' fill='%232fa6b6'/%3E%3Cpath d='M4.0 64.0 L52.0 52.0 L64 64Z' fill='%230b3554'/%3E%3Ccircle cx='64' cy='64' r='5' fill='%23fff'/%3E%3Ccircle cx='64' cy='64' r='2.2' fill='%230b3554'/%3E%3C/svg%3E">
 <style>
 /* =====================================================================
@@ -1834,7 +1835,7 @@ function renderPrefs() {
     safety: `<div class="form"><label>${t("p.rows")}</label><code>${num(lim.max_rows)}</code><label>${t("p.timeout")}</label><code>${lim.timeout_s} s</code><label>${t("p.allowed")}</label><code>SELECT · WITH · UNION</code></div>
       <div class="how" style="margin-top:20px">${[["h1", "search", "#007aff"], ["h2", "code", "#5856d6"], ["h3", "shield", "#34c759"], ["h4", "bars", "#ff9500"]].map(([k, icn, col]) => `<div><i style="--k:${col}">${ic(icn)}</i><div><b>${t(k)}</b><p>${t(k + "d")}</p></div></div>`).join("")}</div>`,
     about: `<div class="about"><svg viewBox="0 0 128 128" style="width:80px;height:80px"><use href="#appicon"/></svg><h2>Kâşif</h2><p>${lang === "tr" ? "Sürüm" : "Version"} ${status?.version || ""}</p>
-      <p style="max-width:440px;margin:12px auto">${t("p.eval")}</p><p><a href="/docs" target="_blank">API</a> · <a href="https://github.com/numan-ak/kasif" target="_blank" rel="noopener">GitHub</a> · MIT · © Numan AK</p></div>`,
+      <p style="max-width:440px;margin:12px auto">${t("p.eval")}</p><p><a href="/docs" target="_blank">API</a> · <a href="https://github.com/numan-ak/kasif" target="_blank" rel="noopener">GitHub</a> · MIT · © <a href="https://numanak.com" target="_blank" rel="noopener">Numan AK</a></p></div>`,
   }[ptab];
   $("#pwB").innerHTML = body;
   $$("#pwB .seg").forEach((sg) => { segThumb(sg); $$("button", sg).forEach((b) => (b.onclick = () => {

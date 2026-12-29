@@ -251,6 +251,6 @@ evals/          gold-SQL question sets and the evaluation script
 ## Author
 
 **Numan AK**, Computer Engineering, Sakarya University
-[GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak)
+[numanak.com](https://numanak.com) · [GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak) · [hello@numanak.com](mailto:hello@numanak.com)
 
 Licensed under the [MIT License](LICENSE).
