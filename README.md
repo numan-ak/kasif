@@ -12,7 +12,7 @@ It works **without an LLM**. A rule engine built on a *semantic layer* handles e
 
 > *Kâşif* is Turkish for "explorer".
 
-**▶ Try it: https://numan-ak.github.io/kasif/** (phone and desktop, installable, your data stays on your device)
+**▶ Try it: https://numanak.com/kasif/** (phone and desktop, installable, your data stays on your device)
 
 ![Kâşif web UI](docs/screenshot.jpg)
 
