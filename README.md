@@ -156,7 +156,7 @@ kasif ask "Geçen çeyrekte bölgelere göre ciro"
 kasif sql "SELECT segment, COUNT(*) FROM musteriler GROUP BY 1"
 
 # Docker
-docker build -t kasif . && docker run -p 8200:8200 -v kasif-data:/data kasif
+docker build -t kasif . && docker run -p 127.0.0.1:8200:8200 -v kasif-data:/data kasif
 ```
 
 ### Optional: connect an LLM
